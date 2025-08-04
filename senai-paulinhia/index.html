@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praia do Brasil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <ul id="barranavegacao">
+        <li class="menu"> <a href="#copacabana">Copacabana</a></li>
+        <li class="menu"> <a href="#riviera">Riviera</a></li>
+        <li class="menu"> <a href="#baia-do-sancho">Baia do Sancho</a></li>
+        <li class="menu"> <a href="#jericoacoara">Jericoacoara</a></li>
+        <li class="menu"> <a href="#porto-de-galinhas">Porto de Galinhas</a></li>
+        <li class="menu"> <a href="#verao">Cuidados no Verão</a></li>
+        <li class="menu"> <a href="#dicas">Dicas</a></li>
+        <li class="menu"> <a href="#visite">Visite</a></li>
+    </ul>
+        <!--acertar em casa pois criou mais uma estrutura de navegação-->
+<!--criando o menu check - menu aparecera quando a tela estiver pequena-->
+    <!--cria um checkbox que ficara invisivel  e servira de gatilho para abrir/fechar o menu mobile-->
+    <input type="checkbox" id="menu-check">
+    <label for="menu-check" class="menuicone">&#9776;menu</label>
+    <!--Estrutura mais recente que permite agrupar elementos de navegação da pagina-->
+    <nav class="mobile-menu">
+         <a href="#copacabana">Copacabana</a>
+         <a href="#riviera">Riveira</a>
+         <a href="#baiadosancho">Baia do Sancho</a>
+         <a href="#jericoacoara">Jericoacoara</a>
+         <a href="#portodegalinhas">Porto de Galinhas</a>
+         <a href="#verao">Cuidados no Verão</a>
+         <a href="#dicas">Dicas</a>
+         <a href="#visite">Visite também</a>
+    </nav>
+    <h1>🌊Praias do Brasil🌊</h1>
+    <!--estrutura de organizção das informações dentro de uma pág-->
+    <section id="copacabana">
+        <h3>Copacabana - RJ</h3>
+        <!--Adiciona uma imagem-->
+        <div class="div-imagens">
+            <img src="imagem/copacabana brasil.webp" alt="copacabana">
+            <img src="imagem/praia-angra-dos-reis.jpg" style="height: 399px;" alt="praia-angra-dos-reis">
+        </div>
+        <h2>Restaurante recomendadas</h2>
+        <!--criando uma lista não ordenada-->
+        <ul><!--Estrutura de lista não ordenada-->
+            <li>Nossa primeira recomendação é o restaurante 
+                <a href="https://marius.com.br/">Marius</a>, conhecido por sua cozinha Brasileira e Mediterrânea.</li>
+                <!--2 recomendação do restaurante-->
+                <li>
+                    <a href="https://fogodechao.com.br">Fogo do chão</a>, com os melhores cortes de carnes com varias opções.
+                </li>
+                <!--3 recomendação do restaurante agora japones-->
+                <li>
+                    <a href="https://www.jappadaquitanda.com.br/">Jappa da Quintada</a>, conhecido pela sua comida de muita tradição e um lugar de requinte moderno e tranquilo.
+                </li>
+            
+        </ul><!--fim da lista não ordenada-->
+        <h2>O que fazer em Copacabana</h2>
+        <ol><!--lista ordenada-->
+            <li>O clássico: Você pode tomar sol, pegar um bronze, nadar ou simplismente relaxar na areia com uma água de coco.</li>
+            <li>Forte de Copacabana.</li>
+            <li>Feirinha de Copacabana.</li>
+            <li>Museu do exército com vista para o mar.</li>
+            <li>Avenida Atlântica para passear de bicicleta e caminhada.</li>
+            <li>Mirante do Leme.</li>
+            <li>Parque Estadual da Chacrinha</li>
+            <li>Copacabana Palace.</li>
+        </ol><!--fim da lista ordenadas-->
+    </section>
+    <section id="riviera">
+        <h3>Praia Riviera - SP</h3>
+        <div class="div-imagens">
+        <img src="imagem/Riviera Praia.webp" alt="Riviera">
+        <img src="imagem/praia-anchieta-sp.jpg" style="height: 401px;" alt="praia-anchieta-sp">
+        </div>
+        <h2>Restaurante recomendados</h2>
+        <ul>
+            <li>
+                <a href="https://www.maremonti.com.br/">Maremonti</a>, restaurante com ênfase no menu de massas e pratos tipicos</li>
+            <li> 
+                <a href="https://www.restaurantejangada.com.br/">Restaurante Jangada</a>, a genialidade do especialista em peixes e frutos-do-mar traz uma experiência única da nossa cozinha para o seu prato.</li>
+            <li>    
+                <a href="https://restaurantefunchal.com.br/">Restaurante Funchal</a>, um cardápio que conta com uma variedade de peixes, frutos do mar, massas e carnes, e deliciosos drinks.
+            </li>
+        </ul>
+        <h2>O que fazer em Riveira</h2>
+        <ol>
+            <li>Alugar e equipamentos para surf.</li>
+            <li>Andar pelas ferinhas de atersanato.</li>
+            <li>Também conhecer o shopping perto da praia.</li>
+            <li>Tomar aquela agua de coco.</li>
+        </ol>
+    </section>
+    <section id="baia-do-sancho">
+        <h3>Baia do Sancho - PE</h3>
+        <div class="div-imagens">
+        <img src="imagem/baia do sancho.jpg" alt="Baia do Sancho">
+        <img src="imagem/praias-guaruja-praia-pernambuco.jpeg" style="height: 400px;" alt="praias-guaruja-praia-pernambuco">
+        </div>
+        <h2>Restaurante e 🍹Bares Fernando de Noronha.</h2>
+        <ul>
+            <li>
+                <a href="https://www.bardomeionoronha.com/">Bar do meio</a>, inclui pratos como peixes frescos do dia, frutos do mar, e petiscos que capturam a essência da culinária nordestina, com influências.</li> internacionais. 
+             <li> <a href="https://bardocachorro.com.br/">Bar do Cachorro</a>, é conhecido por sua gastronomia que celebra os sabores locais, com destaque para frutos do mar frescos e pratos regionais, harmonizados com uma vista espetacular e ambiente acolhedor. </li>
+               <li><a href="https://opiconoronha.com.br/">O pico Noronha</a>, a experiência gastronômica repleta de sabores e também se completa por drinks originais e um ambiente aconchegante, além de um atendimento de qualidade.
+            </li>
+        </ul>
+        <h2>Paraiso Noronha lugares para conhecer e ter uma experiencia.</h2>
+        <ol>
+            <li>Mergulhar nesse paraiso de aguas cristalinas, e ver os peixes bem de perto.</li>
+            <li>Trilhas, e conhecer outros lugarares inesquesivel.</li>
+            <li>Mirante que têm uma visão para o Morro do Dois Irmãos.</li>
+            <li>Conhecer as praias vizinhas nesse lugar paradisíaco.</li>
+        </ol>
+    </section>
+    <section id="jericoacoara">
+        <h3>Jericoacoara - CE</h3>
+        <div class="div-imagens">
+        <img src="imagem/jericoacoara pedra furada.jpg" alt="Praia Jericoacoara">
+        <img src="imagem/praia-canoa-quebrada-ceara.jpg" style="height: 400px;" alt="praia-canoa-quebrada-ceara">
+        </div>
+        <h2>Restaurante e Bares Jericoacoara.</h2>
+        <ul>
+            <li>
+                <a href="https://nomadsjeri.com.br/">Pizzaria</a>, um lugar bastante acolhedor com varios sabores de massa, e um cardapio variado.</li>
+            <li><a href="https://in-on.com.br/">Restaurante IN-ON Nordestino</a>, restaurante em Jericoacoara onde a tradição nordestina encontra o cenário paradisíaco.</li>
+            <li><a href="https://clubventos.com/br/jericoacoara/club/restaurante">Club do vento restaurante</a>, além de poder fazer suas refeições na beira da praia, drinks, pratos à la carte, sobremesas, dentre diversas outras opções.
+            </li>
+        </ul>
+        <h2>Jericoacoara locais imperdiveis que vale a pena vivenciar.</h2>
+        <ol>
+            <li>Passeio de quadriciclo para conhecer as Dunas e a famosa Árvore da Preguiça.</li>
+            <li>Piscina Naturais formadas em as pedras.</li>
+            <li> Buraco Azul de Caiçara, Lagoa do Paraíso.</li>
+            <li>Andar pelas praias e ver o por do sol.</li>
+        </ol>
+    </section>
+    <section id="porto-de-galinhas">
+        <h3>Porto de Galinhas - PE</h3>
+        <div class="div-imagens">
+        <img src="imagem/porto de galinhas (1).jpg" alt="Porto de Galinhas">
+        <img src="imagem/Praia_Pontal_do_Jaguaribe-PE.jpg"  style="height: 450px;" alt="Praia_Pontal_do_Jaguaribe-PE">
+        </div>
+        <h2> Restaurante e Bares Porto de Galinhas.</h2>
+        <ul>
+            <li>
+                <a href="https://linktr.ee/deboaportodegalinhas">Pizzaria</a>, além de seu cardapio variado de massas, e também pratos tipicos.</li> 
+            <li><a href="https://www.aquipede.com.br/sushipraia">Sushi Praia</a>, comida oriental, e de sabores variados.</li>
+            <li><a href="oja.neemo.com.br/cotipetiscaria">Coti Petiscaria</a>, porções de iscas e entre outros pratos exclusivo.
+            </li>
+        </ul>
+        <h2>Locias maravilhosos para ver em Porto de Galinhas.</h2>
+        <ol>
+            <li>Farol do Porto de Galinhas.</li>
+            <li>Feira de Artesanato.</li>
+            <li>Sorveteria Artesanal.</li>
+            <li>Conhecer outra praias vizinhas.</li>
+        </ol>
+    </section>
+    <section id="verao">
+         <h2>Cuidados no Verão.</h2>
+        <p>Dicas para aproveitar esse Verão é importante sempre se hidratar, manter-se previnido do raios solares.</p>
+        <img src="imagem/verão.jpg" alt="Verão">
+        <ul>
+            <li>Utilize sempre o protetor solar.</li>
+            <li>Faça refeições leves e frescas, coma frutas.</li>
+            <li>Hidratação, beba bastante água.</li>
+            <li>Use roupas leves, soltas e de cores claras.</li>
+            <li>Cuidados com crianças e idosos.</li>
+        </ul>
+    </section>
+    <section id="dicas">
+        <h2>Dicas para não perder crianças na praia.</h2>
+        <p>Para evitar perder crianças na praia, é essencial ficar atento com as crianças. Algumas dicas sempre é importante estabelecer um ponto de encontro.</p>
+        <img src="imagem/criancas-felizes-brincando-na-praia.jpg" alt="Crianças brincando na praia">
+        <ol>
+            <li>Supervisão constante mantenha as crianças sempre por perto</li>
+            <li>Pulseiras de identificação</li>
+            <li>Roupas coloridas</li>
+            <li>Estabeler um ponto de encontro ou de algum quiosque</li>
+            <li>Levar brinquedos para criança ficar por perto.</li>
+            <li>Ensinar a pedir ajuda principalmente para salva-vidas.</li>
+            <li>Evite horarios de pico com grande movimentação de pessoas</li>
+            <li>Protetor solar adequado para a pele da criança.</li>
+        </ol>
+    </section>
+   <section id="visite">
+        <h2>Visite também outras Praias</h2>
+        <!--a div tabem é uma estrutura organizadora de elementos-->
+        <div id="container">
+        <!--construindo cards-->
+        <!--card n 1-->
+        <div class="card" style="width: 18rem">
+            <img src="imagem/pao-de-açucar-rj.webp" style="width: 300px; height: 200px;" alt="pão-de-açucar">
+            <div class="card-body">
+                <h5 class="card-title">Pão de Açucar - RJ</h5>
+                <p class="card-text">Fazer aquele passeio de bondinho em um dos pontos turistico maravilhosos.</p>
+               <a class="btn" href="https://www.orlario.com.br/">Visite</a>
+            </div>
+        </div>
+        
+        <!--construindo cards-->
+        <!--card n 2-->
+        <div class="card" style="width: 18rem">
+            <img src="imagem/Morro-dois-Irmaos-e-Baia-dos-Porcos.webp" style="width: 300px; height: 200px;"alt="baia-dos-porcos">
+            <div class="card-body">
+                <h5 class="card-title">Baia dos Porcos - PE</h5>
+                <p class="card-text">A baía é famosa por suas águas cristalinas e paisagens deslumbrantes.</p>
+                <!--nesse link pode ser da prefeitura-->
+               <a class="btn" href="https://www.noronha.pe.gov.br/">Visite</a>
+            </div>
+        </div>
+        <!--construindo cards-->
+        <!--card n 3-->
+        <div class="card" style="width: 18rem;">
+            <img src="imagem/bahia-trancoso.webp" style="width: 300px; height: 200px;"alt="bahia-trancoso">
+            <div class="card-body">
+                <h5 class="card-title">Praia Trancoso - BA</h5>
+                <p class="card-text">Conhecido por suas praias paradisíacas e atmosfera rústica e charmosa.</p>
+                <!--nesse link pode ser da prefeitura local-->
+                <a class="btn" href="https://aysutrancoso.com/">Visite</a>
+            </div>
+        </div>
+        </div>
+    </section>
+     <footer id="footer">
+        <p>&copy; 2025 Praias Do Brasil 🌴 Todos os direitos reservados.</p>
+    </footer>  
+</body>
+</html>

@@ -1,0 +1,257 @@
+
+html, body{
+/*Definindo o tipo de fonte da pagina web*/
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+}
+section{
+     /*colocando uma cor de fundo em todas as section*/
+    background-color: #6d6b81;
+    /*distancia entre a borda da section e demais elementos externos*/
+    margin-left: 10px;
+    /*distancia entre oconteudo da section e a borda da mesma section*/
+    padding: 20px;
+    /* arrendondamento das bordas da section*/
+    border-radius: 8px;
+    margin-right: 10px;
+}
+h1{
+    text-align: center;
+}
+
+img{
+    /*definindo largura maxima*/
+    max-width: 100%;
+    /*definindo a altura da imagem*/
+    height: auto;
+    border-radius: 8px;
+    /*aplicando margin ou padding em diferentes direções:width: 
+    margin-top - cima 
+    margin-botton - baixo
+    margin-left - esquerda
+    margin-right - direita*/
+    margin-bottom: 10px;
+     width: 600px;
+     gap: 1%;
+
+}
+
+#dicas{
+    /*definindo a cor de fundo da section dicas*/
+    background-color: #ffcc80;
+}
+#dicas img{
+    height: 500px;
+}
+#verao img{
+     height: 500px;
+}
+/*colocando uma cor de fundo na section jericoacoara*/
+#jericoacoara{
+    background-image: linear-gradient(yellow, red);
+}
+p{
+    /*modifica espaçamento entre as linhas da TAG p*/
+    line-height: 1.6;
+}
+.menu{
+    display: inline-block;
+}
+#barranavegacao{
+    margin-top: 0%;
+    /*Tornar fixa nossa barra de navegação mesmo se rolar a pagina*/
+    position: sticky;
+    /*fixar a barra no topo da janela*/
+    top: 0;
+    /*cor de fundo da barra de navegação*/
+    background-color: #686868;
+    border-radius: 8px;
+  /*largura da barra de navegação com a cor de fundo*/
+    height: 60px;
+    margin-left: .5%;/*jogando o intem para esquerda*/
+    margin-right: .5%;/*jogando o item para direita*/
+    /*propriedade para controlar a ordem de empilhamento de elementos que se sobrepõem em uma página web*/
+    z-index: 1000;
+}
+.menu a{
+    color: orange;
+    padding: 15px 15px;
+    /*retirar o sublinhado do link*/
+    text-decoration: none;
+    width: auto;
+    display: inline-block;
+    text-align: center; /*centralizando o texto do link do menu*/
+}
+/*evento hover, aplicando aos nossos itens do menu, funciona da seguinte forma ao passar o mouse em cima*/
+.menu a:hover{
+    /*Ao passar o mouse em cima do link (menu) a cor do fundo modifica*/
+    background-color: rgb(185, 181, 181);
+    color: #f5f5f5;
+    padding: 10px;
+    height: 25px;
+    border-radius: 8px;
+}
+
+ul{
+    list-style-type: none;/*tirando as bolinhas das ul */
+}
+li a{
+    text-decoration: none;/*tirando o sublinhado do texto das tag a que esta dentro da li*/
+    color: orange;
+}
+#jericoacoara li a{
+    color: #4740ad;/*colocando cor especifica nos link da tag (a) a section de jericoacoara*/
+}
+/*começando minha configuração dos cards*/
+/*elemento pai dos cards e colocando flex-wrap*/
+#container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 20px;
+}
+/*essa div foi criada para colocar outras imagens para todas as section do site com a mesma classe*/
+.div-imagens{
+    display: flex;
+    /*define que os itens flexíveis que serão dispostos horizontalmente, lado a lado*/
+    flex-direction: row;
+    /*essa propriedade faz distribui os itens com espaçamento igual e ao redor de cada um*/ 
+    justify-content: space-around;
+    margin: 0 auto;
+}
+
+/*card com configuração box-shadow e uma transição*/
+.card {
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  background-color: #686868;
+  overflow: hidden;
+}
+/*card com houver mudando a cor de fundo simples*/
+.card:hover {
+  background-color: #f0f8ff; /* azul claro suave */
+  transform: translateY(-5px);
+  cursor: pointer;
+}
+/*card da classe todas acertando a imagem */
+.card img {
+  width: 100%;
+  height: auto;
+  border-bottom: 1px solid #ddd;
+}
+/*espaçamento dos cards*/
+.card-body {
+  padding: 15px;
+}
+/*configurando o titulo dos cards*/
+.card-title {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+/*configurando o texto dos cards*/
+.card-text {
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+}
+/*configuração do botão com a class btn*/
+.btn {
+  background-color: #008cba;
+  color: white;
+  padding: 10px 15px;
+  text-decoration: none;
+  border-radius: 5px;
+  display: inline-block;
+  transition: background-color 0.3s ease;
+}
+/*configuração ao passar o mouse no botão e mudar a cor de fundo*/
+.btn:hover{
+background-color: #686868;
+transition: background-color 0.3s ease;
+}
+
+/*configurando o footer de forma simples*/
+#footer{
+  background: linear-gradient(to right, #00c4cc, #26a69a);
+  color: white;
+  text-align: center;
+  padding: 1%;
+  border-radius: 8px;
+  margin-left: .5%;
+  margin-right: .5%;
+}/*fim da minha configuração do footer*/
+
+/*Estilizando o menu responsivo para tamanhos de telas pequenas*/
+/*Faz o nosso menu e todos os seus itens ficarem invisiveis*/
+.menuicone, .mobile-menu, #menu-check{
+    display: none;
+}
+/*O comondo abaixo não está sendo usado*/
+.desktop-menu{
+    display: block;
+}
+
+/*@media é uma regra do css para responsividade, aplicando os estilos a determinadas situações, como por exemplo quando as telas são pequenas demais ou grande demais*/
+@media(max-width:768px){
+    /*escondendo a barra de navegação antiga*/
+    #barranavegacao{
+        display: none;
+    }
+    /*Oculta a caixinha do checkbox*/
+    #menu-check{
+        display: none;
+    }
+    .menuicone{
+        display: block;
+        background-color: #333;
+        color: orange;
+        padding: 10px;
+        cursor: pointer;
+    }
+    .mobile-menu{
+        display: none;
+        flex-direction: column;
+        background-color: #333;
+    }
+    /*essa div foi adcionada dentro do (media) para responsividade celular e criada para colocar outra imagem site*/
+    .div-imagens{
+        /*essa propriedade é para ficar em coluna na tela para celular*/
+        flex-direction: column;
+    }
+
+    .div-imagens img{
+        max-width: 90%;
+        /*testando a largura maxima da imagem para celular na responsividade da imagem*/
+        max-height: 200px;
+        /*Utilizando para especificar como um objeto deve ser redimensionado para se ajustar ao seu container*/
+        object-fit: cover;
+    }
+
+    .mobile-menu a{
+        color: white;
+        padding: 10px;
+        text-decoration: none;
+        border-top:  1px solid rgb(226, 225 ,225);
+    }
+    /*Ativando o menu como checkbox marcado*/
+    #menu-check:checked + .menuicone + .mobile-menu{
+        display: flex;
+    }
+    .mobile-menu a:hover{
+        background-color: #ffcc80;
+    }
+    /*Fixando o menu - no topo*/
+    .menuicone{
+        position: sticky;
+        top: 0;
+    }
+    /*Fixando os itens do menu - opções no topo*/
+    .mobile-menu{
+        position: sticky;
+        top: 42px;
+    }
+}
+/*fim da estilização do menu mobile*/
